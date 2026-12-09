@@ -2,8 +2,6 @@
 
 A minimal, interactive 3D personal portfolio built with **React**, **TypeScript**, **Vite**, **Three.js**, **Motion**, **Tailwind CSS**, **React Router**, **React Hook Form + Zod**, and an **Express** contact API.
 
-Designed in **Pure Black (`#000000`)**, **Dark Charcoal (`#101010`)**, **White (`#FFFFFF`)**, **Light Gray (`#A3A3A3`)**, and **Acid Lemon (`#D7FF00`)**, highlighting Amanuel Bereket's path toward **AI Engineering**.
-
 ---
 
 ## Pages & Structure
@@ -29,21 +27,7 @@ Designed in **Pure Black (`#000000`)**, **Dark Charcoal (`#101010`)**, **White (
 | Learning journey stages | `src/data/journey.ts` |
 | Optional portrait photo | `public/images/profile/amanuel.jpg` |
 
----
-
-## Running Locally (Windows PowerShell)
-
-```powershell
-npm install
-npm run dev
-```
-
-### Type-Check & Production Build
-
-```powershell
-npm run lint
-npm run build
-```
+portifolio-v3-1.vercel.app
 
 ---
 
