@@ -1,0 +1,1107 @@
+# MASTER DEVELOPMENT PROMPT
+# AMANUEL BEREKET — 3D INTERACTIVE AI & SOFTWARE DEVELOPER PORTFOLIO
+
+Act as a senior full-stack software engineer, creative director, 3D web developer, UI/UX designer, motion designer, and software architect.
+
+Your task is to design and develop a complete, production-quality, responsive, interactive 3D personal portfolio website for Amanuel Bereket.
+
+This is a real software development project, not a static design concept, mockup, landing-page screenshot, or unfinished demonstration.
+
+You must implement all major pages, components, animations, navigation, interactions, data structures, and functional features.
+
+Do not stop after creating the homepage. Build the complete portfolio.
+
+==================================================
+1. OWNER IDENTITY AND PROFESSIONAL BRAND
+==================================================
+
+Full name: Amanuel Bereket
+
+Professional title: AI & Software Developer
+
+University: Wolkite University, Ethiopia
+
+GitHub username: bamanuel977-afk
+
+GitHub display identity: Big-Aman
+
+GitHub profile:
+https://github.com/bamanuel977-afk
+
+GitHub bio:
+"Unknown to me, already known to Him."
+
+Professional positioning:
+
+A software engineering student interested in software development, artificial intelligence, backend engineering, databases, mobile development, desktop applications, automation, and practical technology solutions.
+
+Personal professional statement:
+
+"I am an aspiring AI & Software Developer interested in understanding how technology works, building useful software systems, exploring artificial intelligence, and turning creative ideas into practical digital products."
+
+My philosophy:
+
+"Every great software product begins with a problem worth solving and the willingness to learn how to solve it."
+
+Important:
+Represent me honestly as a developing software engineer. Do not invent professional employment, certifications, awards, clients, completed projects, or expertise.
+
+My portfolio must communicate curiosity, practical development, problem-solving, continuous learning, and technical ambition.
+
+==================================================
+2. MAIN OBJECTIVE
+==================================================
+
+Build a premium personal portfolio that serves five purposes:
+
+1. Professional personal branding.
+2. Showcasing technical skills and real projects.
+3. Internship and employment opportunities.
+4. Scholarship and university applications.
+5. Connecting with developers, collaborators, and potential clients.
+
+The website should communicate professionalism while showing personality, creativity, humor, and technical ability.
+
+The visitor should understand:
+- Who I am.
+- What I study.
+- What I build.
+- What technologies I use.
+- What I am currently learning.
+- What problems I am interested in solving.
+- How to contact me.
+- Where to find my actual source code.
+
+==================================================
+3. VISUAL DESIGN SYSTEM
+==================================================
+
+Design direction:
+
+Luxury dark brown + black + bronze + cream.
+
+Avoid generic purple neon developer templates.
+
+Primary colors:
+
+Obsidian Black: #171310
+Dark Walnut: #241A14
+Chocolate Brown: #493326
+Warm Bronze: #A47752
+Copper Highlight: #C69A72
+Warm Cream: #E9DFD2
+Muted Text: #B8AAA0
+
+Design characteristics:
+
+- Cinematic lighting.
+- Realistic 3D materials.
+- Elegant typography.
+- Soft shadows.
+- Subtle glass effects.
+- Carefully controlled gradients.
+- Premium spacing.
+- Modern editorial layouts.
+- Rounded but not excessively rounded elements.
+- Smooth interactive transitions.
+- Beautiful responsive layouts.
+
+Use consistent design tokens throughout the entire website.
+
+Typography should feel premium and readable.
+
+Possible font combination:
+- Headings: Space Grotesk or similar.
+- Body: Inter or similar.
+- Accent typography: a refined serif font used sparingly.
+
+Do not overcrowd the interface.
+
+==================================================
+4. MOST IMPORTANT: INTERACTIVE 3D WELCOME EXPERIENCE
+==================================================
+
+Create a dedicated welcome page that appears before the main portfolio homepage.
+
+This welcome page is one of the most important parts of the project.
+
+It should be creative, humorous, interactive, memorable, and professionally designed.
+
+It should feel like entering a small digital world.
+
+WELCOME SCENE:
+
+Scene 1 — Dark arrival:
+
+- Start with an elegant dark screen.
+- Introduce animated bronze particles.
+- Display a subtle glowing 3D object.
+- Use cinematic lighting.
+- Reveal the portfolio logo.
+
+Scene 2 — Friendly 3D assistant:
+
+Create a small, friendly, attractive 3D robot or digital assistant.
+
+The character should:
+- Wave when the visitor arrives.
+- Blink naturally.
+- React to mouse movement.
+- Have subtle body movement.
+- Display friendly messages.
+- Have a premium visual appearance matching the dark brown theme.
+
+Use a real 3D model or procedural 3D geometry. Do not simply display a flat image and describe it as interactive 3D.
+
+Scene 3 — Funny introduction:
+
+Display:
+
+"Oh, hey! You made it."
+
+"Welcome to my digital world."
+
+"I'm Amanuel Bereket. I build software, experiment with AI, and occasionally argue with bugs."
+
+Include small humorous reactions:
+
+"Coffee level: Critical."
+
+"Debugging... please do not disturb."
+
+"One more feature before sleeping."
+
+"You found a bug! Congratulations. It was not intentional."
+
+Keep humor intelligent, friendly, and suitable for recruiters and professional visitors.
+
+Scene 4 — Introduce the portfolio:
+
+Display:
+
+"Not just another portfolio."
+
+"Explore my software engineering journey, projects, experiments, technical interests, and ideas."
+
+Scene 5 — Enter:
+
+Display a beautiful animated bronze portal or interactive entrance.
+
+Primary button:
+"LET'S EXPLORE"
+
+Secondary button:
+"SKIP INTRO"
+
+After clicking the primary button, smoothly transition to the main homepage.
+
+WELCOME PAGE FUNCTIONAL REQUIREMENTS:
+
+- The visitor can skip immediately.
+- Intro animation should normally last approximately 5–8 seconds.
+- Do not force visitors to watch.
+- Add an optional sound toggle.
+- Sound must be disabled by default.
+- Add a remember-intro preference.
+- Returning visitors may bypass the intro.
+- Provide a reduced-motion alternative.
+- Optimize 3D rendering for mobile.
+- Avoid blocking the actual portfolio.
+- Make all controls keyboard accessible.
+
+==================================================
+5. MAIN HOMEPAGE
+==================================================
+
+After the welcome experience, display a premium homepage.
+
+Navigation:
+
+- Home
+- About
+- Projects
+- Skills
+- Journey
+- Innovation
+- Resume
+- Contact
+
+Hero section:
+
+Display:
+
+AMANUEL BEREKET
+
+AI & SOFTWARE DEVELOPER
+
+Main heading:
+
+"Building intelligent software. Turning ideas into reality."
+
+Description:
+
+"I explore software engineering, artificial intelligence, backend systems, and emerging technologies to build practical digital experiences."
+
+Buttons:
+
+- Explore Projects
+- About Me
+- Download CV
+
+Include:
+- My real profile photograph placeholder.
+- GitHub link.
+- LinkedIn placeholder.
+- Email placeholder.
+- Professional availability status, editable by me.
+
+Create a large interactive 3D object on the right side.
+
+Possible visual:
+A floating bronze geometric sculpture, abstract metallic sphere, or sophisticated procedural object.
+
+Use real lighting, material properties, shadows, and animation.
+
+The object should react subtly to mouse movement.
+
+==================================================
+6. ABOUT ME PAGE
+==================================================
+
+Create a complete professional About Me page.
+
+Use this introduction:
+
+"Hello! I'm Amanuel Bereket, a Software Engineering student at Wolkite University, Ethiopia, with a strong interest in software development, emerging technologies, and building practical digital solutions.
+
+I am passionate about understanding how software works, from designing user interfaces to developing backend systems, managing databases, and integrating intelligent technologies.
+
+My technical learning journey has included Python programming, data analysis with Pandas, backend development with FastAPI, relational database management with PostgreSQL, Android development, and desktop application development.
+
+I have also explored technologies and services such as Firebase, GitHub, Kotlin, Jetpack Compose, C#, .NET, and AI APIs.
+
+Beyond learning individual technologies, I enjoy exploring and developing software project ideas. Some of my interests include social networking platforms, productivity applications, AI-powered assistants, educational automation, and intelligent systems for identifying real-world mechanical components.
+
+I am particularly interested in the intersection of software engineering and artificial intelligence.
+
+I believe technology should not only be advanced but also accessible, practical, and useful to people.
+
+I consider myself a continuous learner, problem-solver, and aspiring software engineer.
+
+My goal is to become a well-rounded software engineer capable of designing, developing, and delivering reliable applications that make a meaningful difference."
+
+Include:
+
+- Profile photograph.
+- Academic background.
+- Technical interests.
+- Engineering philosophy.
+- Personal goals.
+- Downloadable CV.
+- Social links.
+
+==================================================
+7. TECHNICAL SKILLS PAGE
+==================================================
+
+Create an interactive skills page.
+
+Organize technologies by category.
+
+PROGRAMMING:
+- Python
+- C#
+- Kotlin
+
+BACKEND:
+- FastAPI
+
+DATABASES:
+- PostgreSQL
+- MySQL
+- SQLite
+
+MOBILE:
+- Android development
+- Kotlin
+- Jetpack Compose
+
+DESKTOP:
+- .NET
+- C#
+- WinUI
+
+ARTIFICIAL INTELLIGENCE:
+- AI API integration
+- Groq
+- Ollama
+- AI assistant development
+- AI automation concepts
+
+CLOUD AND SERVICES:
+- Firebase
+- ImageKit
+
+TOOLS:
+- Git
+- GitHub
+- Visual Studio
+- Android Studio
+- VS Code
+- pgAdmin
+
+Show each technology with:
+- Logo or recognizable icon.
+- Name.
+- Category.
+- Learning or proficiency status.
+- Short description.
+
+Use honest labels such as:
+- Learning
+- Practicing
+- Project experience
+- Familiar
+
+Do not invent proficiency percentages.
+
+Allow me to edit the skill information through a centralized data file.
+
+==================================================
+8. PROJECTS PAGE
+==================================================
+
+Create a beautiful project showcase with detailed individual project pages.
+
+Initial projects:
+
+PROJECT 1 — QELVI / CAMPUS CONNECT
+
+Description:
+A social networking platform concept evolving from a university community application.
+
+Planned features:
+- User authentication.
+- Profiles.
+- Posts.
+- Images and videos.
+- Stories.
+- Reels.
+- Likes and comments.
+- Communities.
+- Events.
+- Media storage.
+- Firebase integration.
+
+PROJECT 2 — NEXORA
+
+Description:
+A Windows-first productivity desktop application.
+
+Technical direction:
+- C#.
+- .NET.
+- WinUI.
+- Entity Framework Core.
+- CommunityToolkit.Mvvm.
+- Desktop architecture.
+- Data visualization.
+
+PROJECT 3 — JARVIS
+
+Description:
+An AI-powered assistant concept focused on voice interaction and intelligent computer assistance.
+
+Technical direction:
+- Python.
+- Groq API.
+- Ollama.
+- Voice interaction.
+- AI integration.
+- Local AI exploration.
+- Multilingual interaction.
+
+PROJECT 4 — CALCVERSE
+
+Description:
+An Android calculator application focused on simple, practical, offline functionality.
+
+Technical direction:
+- Kotlin.
+- Jetpack Compose.
+- Android development.
+
+PROJECT 5 — PARTTRACE
+
+Description:
+An intelligent spare-parts identification concept.
+
+Proposed features:
+- Camera-based part recognition.
+- Serial number identification.
+- Component dimensions.
+- Machine information.
+- Spare-parts database.
+- Potential Ethiopian language support.
+
+PROJECT 6 — ETHIOPIAN ENTRANCE EXAM BOT
+
+Description:
+An educational Telegram automation project that helps Ethiopian students practice entrance examination questions.
+
+Planned features:
+- Automatic questions.
+- Multiple-choice voting.
+- Explanations.
+- Multiple subjects.
+- Educational content.
+- Automated scheduling.
+
+PROJECT PAGE REQUIREMENTS:
+
+Every project must have:
+
+1. Project title.
+2. Short description.
+3. Detailed explanation.
+4. Problem being solved.
+5. Proposed solution.
+6. Features.
+7. Technology stack.
+8. My role and contribution.
+9. Development status.
+10. Screenshots.
+11. Demo video, if available.
+12. GitHub repository button.
+13. Live demo button, if available.
+14. Related projects.
+
+Use distinct project images and visual identities.
+
+Do not invent repository URLs.
+
+Use editable placeholders until actual links and screenshots are supplied.
+
+Project statuses must distinguish:
+- Completed.
+- In development.
+- Experimental.
+- Concept.
+
+Do not present every project as completed.
+
+==================================================
+9. GITHUB LIVE INTEGRATION
+==================================================
+
+GitHub is an important part of my professional identity.
+
+Username:
+bamanuel977-afk
+
+Profile:
+https://github.com/bamanuel977-afk
+
+Display identity:
+Big-Aman
+
+Implement a GitHub section that retrieves my PUBLIC GitHub information using the official GitHub REST API.
+
+Endpoints:
+
+GET https://api.github.com/users/bamanuel977-afk
+
+GET https://api.github.com/users/bamanuel977-afk/repos?per_page=100&sort=updated
+
+Display available information:
+
+- Profile photograph.
+- Username.
+- Public bio.
+- Public repository count.
+- Followers.
+- Following.
+- Public repositories.
+- Repository descriptions.
+- Main programming language.
+- Stars.
+- Forks.
+- Last updated dates.
+- Repository links.
+
+Create an attractive repository explorer.
+
+Repository explorer functionality:
+
+- Search repositories.
+- Filter by programming language.
+- Sort by recently updated.
+- Sort by stars.
+- Sort alphabetically.
+- Open repositories on GitHub.
+
+Include:
+- View GitHub Profile.
+- View All Repositories.
+- Refresh GitHub Data.
+
+GITHUB DATA ACCURACY:
+
+- Retrieve actual public information.
+- Never hardcode changing GitHub statistics.
+- Never fabricate stars, followers, repositories, or contributions.
+- Distinguish unavailable information from zero.
+- Show loading states.
+- Show friendly API errors.
+- Handle rate limits.
+- Cache public data appropriately.
+- Do not request a GitHub password.
+- Do not expose private tokens in frontend source code.
+- Never claim to show private repositories.
+- Explain if public API data is temporarily unavailable.
+
+Use the actual GitHub API data to power the GitHub section.
+
+Featured project cards may use manually selected repository URLs from my editable configuration.
+
+==================================================
+10. MY LEARNING JOURNEY
+==================================================
+
+Create a visual professional learning timeline.
+
+Include:
+
+- Software Engineering education at Wolkite University.
+- Python fundamentals.
+- Pandas.
+- FastAPI fundamentals.
+- PostgreSQL learning.
+- Android development exploration.
+- Desktop software development.
+- Artificial intelligence experimentation.
+
+Display learning stages, descriptions, and actual dates when supplied.
+
+Allow new entries to be added later.
+
+Do not invent dates, certificates, or employment history.
+
+==================================================
+11. EDUCATION AND ACHIEVEMENTS
+==================================================
+
+Education:
+
+Wolkite University, Ethiopia.
+
+Program:
+Software Engineering.
+
+Academic level:
+Bachelor-level studies.
+
+GPA:
+3.80, subject to my confirmation before publication.
+
+Create sections for:
+
+- Education.
+- Academic projects.
+- Certificates.
+- Training.
+- Awards.
+- Scholarships.
+- Academic achievements.
+
+Provide upload-ready image placeholders for certificates.
+
+Never invent a certificate, award, scholarship, or qualification.
+
+==================================================
+12. INNOVATION AND IDEAS
+==================================================
+
+Create an innovation section to display future-oriented software ideas.
+
+Initial topics:
+
+- PARTTRACE.
+- Ethiopian-language AI applications.
+- Educational technology.
+- AI assistants.
+- Automation.
+- Practical software solutions for local problems.
+
+Every idea should explain:
+- The problem.
+- Why the problem matters.
+- The proposed solution.
+- Possible technologies.
+- Potential users.
+- Current status.
+
+Make this section visually distinct from completed projects.
+
+==================================================
+13. RESUME PAGE
+==================================================
+
+Create a professional resume page.
+
+Include:
+- Name.
+- Professional title.
+- About statement.
+- Education.
+- Technical skills.
+- Projects.
+- Experience, only if actual experience is provided.
+- Certifications.
+- Contact information.
+- Social profiles.
+
+Add a real PDF download button.
+
+Use:
+public/resume/amanuel-cv.pdf
+
+If no CV exists, show a clear editable placeholder rather than a fake download.
+
+Ensure the CV layout is suitable for professional and scholarship applications.
+
+==================================================
+14. CONTACT PAGE
+==================================================
+
+Create a working contact page.
+
+Fields:
+
+- Full name.
+- Email.
+- Subject.
+- Message.
+
+Requirements:
+
+- Required field validation.
+- Email validation.
+- Clear error messages.
+- Loading state.
+- Success state.
+- Spam protection.
+- Actual message delivery.
+
+Use a secure email service or backend API.
+
+Do not create a fake submit button.
+
+My contact details must be editable.
+
+Initial placeholders:
+
+Email: [ADD REAL EMAIL]
+
+LinkedIn: [ADD REAL LINK]
+
+Telegram: [ADD REAL LINK]
+
+GitHub:
+https://github.com/bamanuel977-afk
+
+==================================================
+15. ANIMATIONS AND INTERACTIONS
+==================================================
+
+Use professional animation techniques.
+
+Implement:
+
+- Smooth page transitions.
+- Scroll-triggered reveals.
+- Staggered text animations.
+- 3D object movement.
+- Mouse-responsive objects.
+- Subtle particle effects.
+- Animated navigation indicator.
+- Project card hover interactions.
+- Technology card animations.
+- Loading transitions.
+- Custom cursor effects, only where they improve usability.
+- Smooth section navigation.
+- Mobile-friendly touch interactions.
+
+Avoid:
+- Excessive animation.
+- Unnecessary bouncing.
+- Flashing effects.
+- Long loading screens.
+- Animations that block navigation.
+- Unreadable moving text.
+
+Respect reduced-motion preferences.
+
+==================================================
+16. RESPONSIVE DESIGN
+==================================================
+
+The complete website must work on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android phones.
+- iPhones.
+
+Requirements:
+
+- Responsive navigation.
+- Mobile menu.
+- Responsive project cards.
+- Adaptive typography.
+- Touch-friendly buttons.
+- Optimized 3D scenes.
+- No horizontal overflow.
+- Proper image sizing.
+- Readable text.
+- Responsive contact forms.
+
+The mobile version must be intentionally designed, not just a compressed desktop page.
+
+==================================================
+17. TECHNICAL STACK
+==================================================
+
+Recommended stack:
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+
+3D:
+- Three.js.
+- React Three Fiber.
+- Drei.
+
+Animations:
+- Motion for React.
+
+Styling:
+- Tailwind CSS.
+- Custom CSS variables.
+
+Routing:
+- React Router.
+
+Icons:
+- Lucide React.
+
+Forms:
+- React Hook Form.
+- Zod validation.
+
+Data:
+- Centralized TypeScript data files.
+
+GitHub:
+- Official GitHub REST API.
+
+Deployment:
+- Vercel.
+
+Choose compatible, maintained dependency versions.
+
+Avoid unnecessary dependencies.
+
+Do not build a backend or database unless a real feature requires it.
+
+==================================================
+18. RECOMMENDED PROJECT STRUCTURE
+==================================================
+
+amanuel-portfolio/
+
+public/
+  images/
+    profile/
+    projects/
+    certificates/
+  models/
+  resume/
+  favicon.svg
+
+src/
+  components/
+    Navbar.tsx
+    Footer.tsx
+    LoadingScreen.tsx
+    ProjectCard.tsx
+    SkillCard.tsx
+    ContactForm.tsx
+    GitHubRepositoryCard.tsx
+
+  three/
+    HeroScene.tsx
+    WelcomeScene.tsx
+    RobotAssistant.tsx
+    FloatingObject.tsx
+    SceneLights.tsx
+
+  pages/
+    WelcomePage.tsx
+    HomePage.tsx
+    AboutPage.tsx
+    ProjectsPage.tsx
+    ProjectDetailsPage.tsx
+    SkillsPage.tsx
+    JourneyPage.tsx
+    InnovationPage.tsx
+    ResumePage.tsx
+    ContactPage.tsx
+
+  sections/
+    Hero.tsx
+    About.tsx
+    Skills.tsx
+    Projects.tsx
+    GitHub.tsx
+    Journey.tsx
+    Education.tsx
+    Innovation.tsx
+    Contact.tsx
+
+  data/
+    profile.ts
+    projects.ts
+    skills.ts
+    education.ts
+    journey.ts
+    socialLinks.ts
+
+  services/
+    githubService.ts
+    contactService.ts
+
+  hooks/
+  styles/
+  App.tsx
+  main.tsx
+
+index.html
+package.json
+README.md
+.gitignore
+
+Keep the architecture modular and understandable.
+
+==================================================
+19. CENTRALIZED PERSONAL CONTENT
+==================================================
+
+Make it easy for me to update the website.
+
+Create centralized configuration files.
+
+Examples:
+
+profile.ts:
+- Name.
+- Professional title.
+- Bio.
+- University.
+- Location.
+- Email.
+- Profile image.
+- Resume file.
+- Availability.
+
+projects.ts:
+- Project title.
+- Description.
+- Technologies.
+- Images.
+- Status.
+- Repository URL.
+- Live demo URL.
+- Features.
+
+skills.ts:
+- Technology.
+- Category.
+- Learning status.
+- Description.
+
+socialLinks.ts:
+- GitHub.
+- LinkedIn.
+- Telegram.
+- Email.
+
+Use obvious placeholders for missing information.
+
+Provide clear documentation explaining exactly where I should place my real photograph, CV, screenshots, social links, and project URLs.
+
+==================================================
+20. QUALITY, SECURITY AND PERFORMANCE
+==================================================
+
+This is a professional portfolio. Quality matters.
+
+Implement:
+
+- Clean TypeScript.
+- Reusable components.
+- Proper routing.
+- Error boundaries.
+- Loading states.
+- 404 page.
+- Form validation.
+- Secure contact handling.
+- Safe external links.
+- SEO metadata.
+- Open Graph metadata.
+- Favicon.
+- Semantic HTML.
+- Accessibility.
+- Keyboard navigation.
+- Reduced-motion support.
+- Image optimization.
+- Lazy loading.
+- 3D asset optimization.
+- Responsive testing.
+- Error handling.
+- Browser compatibility.
+
+Do not expose API secrets.
+
+Do not place sensitive credentials in GitHub.
+
+Do not create fake statistics or nonfunctional features.
+
+==================================================
+21. SEO AND PROFESSIONAL PRESENTATION
+==================================================
+
+Page title:
+
+Amanuel Bereket | AI & Software Developer
+
+Description:
+
+"Explore the portfolio of Amanuel Bereket, an AI & Software Developer and Software Engineering student interested in artificial intelligence, backend development, mobile applications, and practical software solutions."
+
+Include:
+- Unique page titles.
+- Meta descriptions.
+- Social sharing images.
+- Sitemap.
+- Robots configuration.
+- Canonical URLs when the domain is configured.
+- Structured personal profile information where appropriate.
+
+==================================================
+22. TESTING AND DEPLOYMENT
+==================================================
+
+Before considering the project finished:
+
+1. Install all dependencies.
+2. Run the application locally.
+3. Check all routes.
+4. Test the welcome experience.
+5. Test skip-intro behavior.
+6. Test animations.
+7. Test GitHub API integration.
+8. Test repository links.
+9. Test project pages.
+10. Test contact form delivery.
+11. Test CV download.
+12. Test mobile responsiveness.
+13. Test accessibility.
+14. Run production build.
+15. Fix all build errors.
+16. Check browser console errors.
+17. Document deployment instructions.
+
+Provide:
+
+- Complete source code.
+- package.json.
+- README.md.
+- .gitignore.
+- Installation commands.
+- Development commands.
+- Production build instructions.
+- Vercel deployment guide.
+
+Do not claim the website is deployed until it actually is.
+
+==================================================
+23. DEVELOPMENT RULES
+==================================================
+
+Follow these rules throughout development:
+
+1. Build a complete application, not a screenshot.
+2. Do not stop after the hero section.
+3. Do not use fake project data as actual personal achievements.
+4. Do not invent links or credentials.
+5. Do not leave navigation buttons nonfunctional.
+6. Do not leave forms without actual functionality.
+7. Do not replace real 3D functionality with static images.
+8. Do not sacrifice mobile usability for desktop visuals.
+9. Do not introduce unnecessary technologies.
+10. Keep the code maintainable and understandable.
+11. Preserve existing working code when modifying an existing project.
+12. Explain major implementation decisions.
+13. Give me exact commands to run in Windows PowerShell.
+14. Fix errors instead of hiding them.
+15. Test the actual production build.
+
+When developing, first inspect the project directory.
+
+If an existing application exists, inspect its structure and dependencies before changing anything.
+
+Do not delete or overwrite existing work without understanding it.
+
+==================================================
+24. FINAL EXPECTED RESULT
+==================================================
+
+Deliver a complete personal portfolio for:
+
+AMANUEL BEREKET
+AI & SOFTWARE DEVELOPER
+
+The experience should include:
+
+- A funny, interactive 3D welcome page.
+- A premium professional homepage.
+- A detailed About Me page.
+- An interactive technical skills page.
+- A complete project showcase.
+- Individual project details.
+- Live GitHub public profile integration.
+- Repository explorer.
+- Learning journey.
+- Education and achievements.
+- Innovation and ideas.
+- Professional resume.
+- Working contact form.
+- Responsive navigation.
+- 3D scenes and animations.
+- SEO.
+- Accessibility.
+- Performance optimization.
+- Complete documentation.
+- Deployment readiness.
+
+The result should look like a premium personal digital headquarters for an ambitious AI and software developer.
+
+Make the website visually memorable, technically sound, genuinely functional, easy to maintain, and honest about my actual experience.
+
+Start by inspecting the environment, creating the project foundation, and implementing the welcome experience and complete website architecture.
+
+Do not finish with a plan only. Build the actual working application.
