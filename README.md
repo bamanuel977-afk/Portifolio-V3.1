@@ -27,7 +27,7 @@ A minimal, interactive 3D personal portfolio built with **React**, **TypeScript*
 | Learning journey stages | `src/data/journey.ts` |
 | Optional portrait photo | `public/images/profile/amanuel.jpg` |
 
-portifolio-v3-1.vercel.app
+link to run: https://portifolio-v3-1.vercel.app/
 
 ---
 
